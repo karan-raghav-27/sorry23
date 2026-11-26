@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff0e8">
+    <title>Sorry Gudda 🥺</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="film" id="film" aria-label="Sorry Gudda, an animated apology">
+      <div class="paper-grain" aria-hidden="true"></div>
+      <div class="sky-particles" id="sky-particles" aria-hidden="true"></div>
+
+      <div class="story" id="story">
+        <div class="dialogue" id="dialogue" aria-live="polite" aria-atomic="true"></div>
+
+        <svg class="cat" id="cat" viewBox="0 0 800 640" role="img" aria-label="A hand-drawn little cat">
+          <defs>
+            <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="180%">
+              <feGaussianBlur stdDeviation="7"/>
+            </filter>
+          </defs>
+          <ellipse class="cat-shadow" cx="400" cy="556" rx="105" ry="11"/>
+          <g id="sketch" class="cat-part" fill="none" stroke="#8c7b8b" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 7" opacity=".58">
+            <path class="draw-path" d="M288 289 C280 216 329 163 400 161 C476 159 523 211 513 289"/>
+          </g>
+          <g id="tail" class="cat-part" fill="none" stroke="var(--ink)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw-path" d="M465 466 C518 456 553 426 552 393 C551 370 535 359 520 368 C501 380 513 402 533 398 C550 395 562 377 561 359 C561 342 553 331 542 325"/>
+          </g>
+          <g id="body" class="cat-part" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw-path" fill="#fff9f1" d="M339 391 C347 365 367 348 400 348 C433 348 453 365 461 391 C473 427 467 477 469 514 C470 536 453 546 430 546 L370 546 C347 546 330 536 331 514 C333 477 327 427 339 391 Z"/>
+            <path class="draw-path detail-stroke" fill="none" stroke="#d7c6ba" stroke-width="3" d="M375 414 Q400 429 425 414"/>
+          </g>
+          <g id="paws" class="cat-part" stroke="var(--ink)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw-path" fill="#fff9f1" d="M337 500 C319 504 312 519 317 534 C322 546 345 548 371 542 L396 535 L395 500 Z"/>
+            <path class="draw-path" fill="#fff9f1" d="M405 500 L404 535 L429 542 C455 548 478 546 483 534 C488 519 481 504 463 500 Z"/>
+            <path class="draw-path detail-stroke" fill="none" stroke-width="2.5" d="M340 530 l1 7 M355 528 l1 8 M445 528 l-1 8 M460 530 l-1 7"/>
+            <path class="draw-path together-paw" fill="#fff9f1" d="M371 476 C372 466 382 462 390 468 Q397 474 400 485 Q403 474 410 468 C418 462 428 466 429 476 C430 488 416 499 400 505 C384 499 370 488 371 476 Z"/>
+          </g>
+          <g id="head" class="cat-part" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw-path" fill="#fff9f1" d="M315 264 C309 217 342 184 400 183 C458 184 491 217 485 264 C480 313 451 354 400 365 C349 354 320 313 315 264 Z"/>
+          </g>
+          <g id="ears" class="cat-part" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw-path left-ear" fill="#fff9f1" d="M327 234 C317 207 314 174 317 148 C318 139 323 138 329 146 L371 196"/>
+            <path class="draw-path right-ear" fill="#fff9f1" d="M429 196 L471 146 C477 138 482 139 483 148 C486 174 483 207 473 234"/>
+            <path class="draw-path inner-ear detail-stroke" fill="none" stroke="#c58e8c" stroke-width="2.5" d="M330 187 C326 172 325 160 326 154 L355 192"/>
+            <path class="draw-path inner-ear detail-stroke" fill="none" stroke="#c58e8c" stroke-width="2.5" d="M445 192 L474 154 C475 160 474 172 470 187"/>
+          </g>
+          <g id="eyes" class="cat-part" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round">
+            <path class="draw-path brow left-brow" fill="none" d="M345 246 Q360 239 375 246"/>
+            <path class="draw-path brow right-brow" fill="none" d="M425 246 Q440 239 455 246"/>
+            <path class="draw-path eye-outline" fill="none" d="M346 270 Q360 257 374 270 Q360 283 346 270Z"/>
+            <path class="draw-path eye-outline" fill="none" d="M426 270 Q440 257 454 270 Q440 283 426 270Z"/>
+            <ellipse class="draw-path eye left-eye" cx="360" cy="270" rx="4.5" ry="7" fill="#51404b" stroke="none"/>
+            <ellipse class="draw-path eye right-eye" cx="440" cy="270" rx="4.5" ry="7" fill="#51404b" stroke="none"/>
+            <path class="blink-line" d="M347 271 Q360 276 373 271 M427 271 Q440 276 453 271"/>
+            <path class="tear" d="M456 294 Q467 309 456 318 Q445 309 456 294Z"/>
+          </g>
+          <g id="nose" class="cat-part" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw-path" fill="#b98279" d="M394 296 Q400 292 406 296 Q405 304 400 305 Q395 304 394 296Z"/>
+            <path class="draw-path" fill="none" d="M400 305 Q399 315 389 317 M400 305 Q401 315 411 317"/>
+            <path class="draw-path whisker" fill="none" stroke-width="2" d="M378 307 Q355 301 339 296 M378 315 Q355 315 337 319 M422 307 Q445 301 461 296 M422 315 Q445 315 463 319"/>
+          </g>
+          <g id="details" class="cat-part" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path class="draw-path" fill="none" stroke="#cdbdb1" d="M383 331 Q400 338 417 331"/>
+            <path class="draw-path little-heart" fill="#efb2b8" stroke="none" d="M570 262 C558 250 540 261 550 275 L570 294 L590 275 C600 261 582 250 570 262Z"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="decision-controls" id="decision-controls" aria-hidden="true">
+        <button class="choice-button yes-button" id="yes-button" type="button">Maaf kiya? 🥺</button>
+        <button class="choice-button no-button" id="no-button" type="button" aria-hidden="true" tabindex="-1">Nahi maan rahi 😤</button>
+      </div>
+      <div class="dodge-caption" id="dodge-caption" aria-hidden="true">Pakdi nahi jaa rahi 🥺</div>
+
+      <button class="skip-button" id="skip-button" type="button">Skip</button>
+      <button class="replay-button" id="replay-button" type="button" hidden>Replay 🔁</button>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
